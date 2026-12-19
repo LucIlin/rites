@@ -35,6 +35,9 @@ When these docs have content, treat them as the source of truth for design inten
 ## Instructions 
 
 - If a doc says something exists but you can’t find it in the code, say so and ask instead of assuming
+- Before quoting or citing a decision, doc section or line, read the full entry under its heading in the file. Never attribute a quote to a decision ID, or state what an entry says, from grep fragments, commit messages or memory. If you haven't read the entry, say so instead of citing it.
+- Answer the question asked and don't add unrequested findings.
+- The repo is at the design stage, so don't describe the schema as "implemented". Say what the docs and decision log record.
 
 ## License
 
