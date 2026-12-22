@@ -28,6 +28,7 @@ The project is planned in `docs/`. The files are numbered in reading order. Most
 - `06-design-notes.md`: design notes
 - `07-content-sourcing.md`: content sourcing
 - `08-passage-text-format.md`: passage text format (draft)
+- `09-catalogue-guide.md`: cataloguing process, including tagging
 - `decisions.md`: decision log
 
 When these docs have content, treat them as the source of truth for design intent. Read the relevant ones before implementing anything. When a design decision gets made or changed, record it in `docs/decisions.md`.

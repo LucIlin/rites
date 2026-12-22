@@ -218,7 +218,7 @@ A theme, motif, emotion or ambiance that passages can be labelled with.
 | Column | Null | Constraints |
 |---|---|---|
 | TagID | no | PK, UUID. |
-| Name | no | Non-blank. The English default display name. UNIQUE (Type, Name). |
+| Name | no | Non-blank. The English default display name. UNIQUE across all tag types (D-054). |
 | Description | no | CHECK (length(trim(Description)) > 0). Reader-facing description in English, shown in the apps. The source for future localizations (D-053). |
 | ScopeNote | yes | **Internal.** Tagging guidance that defines the boundaries of the tag. Used for connecting TagNameVariants to Tags. Separate from Description. |
 | Type | no | Enum `tag_type`: `theme`, `motif`, `emotion`, `ambiance`. |
@@ -238,7 +238,7 @@ One name for a Tag in one language (D-051).
 Table rules:
 - UNIQUE (TagID, NormalizedName, LanguageTag): no repeated names per tag and language.
 - Partial UNIQUE (TagID, LanguageTag) WHERE IsPreferred: at most one preferred name per tag and language.
-- Partial UNIQUE (NormalizedName, LanguageTag) WHERE IsPreferred: two tags can't share a preferred name in the same language, even if their types differ.
+- Partial UNIQUE (NormalizedName, LanguageTag) WHERE IsPreferred: two tags can't share a preferred name in the same language, even if their types differ (D-054).
   Names that aren't preferred may be shared between tags.
 
 ### PassageTag

@@ -442,3 +442,27 @@
 - **Why:** none stated
 - **Rejected options:** none stated
 - **Updated:** `docs/02-data-model.md` (Conventions, Tag)
+
+## D-054: Tag names are unique across all types
+- **Date:** 2026-12-22
+- **Status:** DECIDED
+- **Decision:** Every tag name is unique, whatever the tag's type. `Tag.Name` is UNIQUE, which replaces UNIQUE (Type, Name).
+- **Why:** none stated
+- **Rejected options:** Unique per type only, so that a theme and an emotion could share a name – none stated
+- **Updated:** `docs/02-data-model.md` (Tag, TagNameVariant), `docs/09-catalogue-guide.md` (Tagging)
+
+## D-055: Catalogue guide
+- **Date:** 2026-12-22
+- **Status:** DECIDED
+- **Decision:** The process for cataloguing, including the process of tagging, is described in its own file, `docs/09-catalogue-guide.md`.
+- **Why:** none stated
+- **Rejected options:** none stated
+- **Updated:** `docs/09-catalogue-guide.md` (new), `CLAUDE.md` (Documentation layout), `.claude/skills/decision-log/SKILL.md` (Where decisions go)
+
+## D-056: Themes are more specific than emotions
+- **Date:** 2026-12-22
+- **Status:** DECIDED
+- **Decision:** Themes should be more specific than emotions. This is a tagging guideline.
+- **Why:** none stated
+- **Rejected options:** none stated
+- **Updated:** `docs/09-catalogue-guide.md` (Tagging)

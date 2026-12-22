@@ -23,6 +23,7 @@ Only record a decision when the user explicitly confirms it ("log that", "decide
 | `docs/06-design-notes.md` | Screen layout, look and feel |
 | `docs/07-content-sourcing.md` | Content sources and usage rights |
 | `docs/08-passage-text-format.md` | Format of PassageText.Content: blocks, lines, runs, marks, notes |
+| `docs/09-catalogue-guide.md` | Cataloguing process, tagging process and guidelines |
 
 A decision can affect several files. For example, a new field in the data model may change endpoints in the API contract. Update every affected file so the docs stay consistent.
 
