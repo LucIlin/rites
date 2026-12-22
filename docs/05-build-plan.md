@@ -1,6 +1,31 @@
 # 05 Build plan
 
 Small steps. Each has a "done when" check. Order follows the schema-first approach.
+All information about the MVP is kept in this file, because it is temporary (D-057).
+
+## MVP
+
+### Scope
+- Browse and read passages
+- Explore passages by theme, motif or emotion (attributes of a passage)
+- Browse passages by tag: readers pick a Tag and see its Passages through PassageTag. This is the MVP's replacement for connections (D-015).
+- Authors and Works attached to passages
+- The MVP ships the backend and the Android client first. The iOS client follows after validation and is based on the Android version (D-001, D-005).
+
+TODO: confirm and trim this list.
+
+### Left out
+- Customisable view. The MVP has one fixed design (D-003).
+- Connections between passages. They are a planned system (D-015, D-016).
+
+TODO: accounts, favourites, search, offline, social features, per-user personalisation. Decide in or out (D-006).
+
+### Schema
+The MVP schema will be derived from the current revision in `02-data-model.md` (D-026).
+
+### Open questions
+- Which parts of the schema are in the MVP? (D-026)
+- Which marks and blocks do the MVP apps draw? Everything not drawn shows as plain text. The proposal is to draw what the MVP content needs: stanzas, paragraphs, line breaks, indentation, italic, `lang`, the staggered layout of split lines, and speakers and stage directions if drama passages are seeded. (D-037)
 
 ## Step 1: Data model
 - Do: finish `02-data-model.md` for Person, PersonNameVariant, Language, Work, WorkContributor, Passage, PassageText, Tag, TagNameVariant and PassageTag. Connections are a planned system and not part of this step (D-015, D-016).

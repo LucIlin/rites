@@ -287,14 +287,9 @@ Authority control and names (D-046, D-047, D-051):
 
 ## Connections
 Connections between passages are a **planned system**. They are not part of the schema.
-In the MVP, readers find related passages with a tag browser instead: they pick a Tag and see its Passages through PassageTag (D-015).
 How connections will work is an open question (D-016).
-
-## MVP schema
-The MVP schema will be derived from this revision (D-026).
 
 ## Open questions
 - How do connections between passages work? Are they typed or plain links? Are they derived from shared tags or stored? (D-016)
 - What is the final list of `Passage.Form` values? (D-017)
-- Which parts of this schema are in the MVP? (D-026)
 - Which format does `PassageText.Content` use? The draft is a JSON document in `jsonb`, see `08-passage-text-format.md` (D-034).

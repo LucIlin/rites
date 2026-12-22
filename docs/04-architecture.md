@@ -10,7 +10,6 @@
 
 ## How they fit together
 Both apps talk to the one backend through the contract in `03-api-contract.md`.
-The MVP ships the backend and the Android client first. The iOS client follows after validation and is based on the Android version.
 The backend owns all data. The apps hold no business rules the other app
 would need to duplicate.
 

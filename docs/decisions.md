@@ -466,3 +466,12 @@
 - **Why:** none stated
 - **Rejected options:** none stated
 - **Updated:** `docs/09-catalogue-guide.md` (Tagging)
+
+## D-057: MVP information goes in the build plan
+- **Date:** 2026-12-22
+- **Status:** DECIDED
+- **Decision:** Information about the MVP is kept in `docs/05-build-plan.md` and not in the other docs.
+- **Why:** To avoid degrading the docs with temporary information.
+- **Rejected options:** none stated
+- **Updated:** `docs/05-build-plan.md` (MVP, new section), `docs/01-product.md` (MVP scope and Left out of the MVP removed, Language added), `docs/02-data-model.md` (Connections, MVP schema removed, Open questions), `docs/04-architecture.md` (How they fit together), `docs/06-design-notes.md` (Screens), `docs/08-passage-text-format.md` (Search copy, Open questions removed), `CLAUDE.md` (Documentation layout), `.claude/skills/decision-log/SKILL.md` (Where decisions go)
+- **Note:** Earlier entries, such as D-006, D-015, D-018, D-026 and D-037, point to MVP text in the docs it was moved from. That text is now in `docs/05-build-plan.md`.

@@ -13,21 +13,8 @@ than through complete works.
 - People looking to discover new literature by sampling before commiting to a whole work.
 - People that want to experience poetry and literature with specific themes, emotions or ambiances.
 
-## MVP scope
-- Browse and read passages
-- Explore passages by theme, motif or emotion (attributes of a passage)
-- Browse passages by tag (the MVP's replacement for connections, see D-015)
-- Authors and Works attached to passages
-- The MVP ships the backend and the Android client first. The iOS client follows after validation and is based on the Android version.
-- English is the default app language (D-049).
-
-TODO: confirm and trim this list.
-
-## Left out of the MVP
-- Customisable view. The MVP has one fixed design.
-- Connections between passages. They are a planned system (D-015, D-016).
-
-TODO: accounts, favourites, search, offline, social features, per-user personalisation. Decide in or out.
+## Language
+English is the default app language (D-049).
 
 ## Screens
 TODO. Detail goes in `06-design-notes.md`.

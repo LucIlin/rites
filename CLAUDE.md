@@ -24,7 +24,7 @@ The project is planned in `docs/`. The files are numbered in reading order. Most
 - `02-data-model.md`: data model
 - `03-api-contract.md`: API contract
 - `04-architecture.md`: system architecture
-- `05-build-plan.md`: build plan and sequencing
+- `05-build-plan.md`: build plan and sequencing, and all information about the MVP
 - `06-design-notes.md`: design notes
 - `07-content-sourcing.md`: content sourcing
 - `08-passage-text-format.md`: passage text format (draft)

@@ -101,7 +101,7 @@ NFC treats some characters as equivalent that a specialist might want kept apart
 - An additive change (a new optional field, mark or block type) keeps `v`. A change that alters the meaning of existing data bumps `v`.
 
 ## Search copy
-A plain-text copy of the content for full-text search is deferred until search is decided for the MVP (D-006). When it is added, the backend builds it from the runs and stores it next to the content. It can't be a generated column, because the search language comes from `Work.LanguageTag` in another table.
+A plain-text copy of the content for full-text search is deferred until search is decided (D-006). When it is added, the backend builds it from the runs and stores it next to the content. It can't be a generated column, because the search language comes from `Work.LanguageTag` in another table.
 
 ## Conversion from sources
 One converter per source, each producing the same JSON. This keeps the database independent of where the text came from (requirement 1). The sources below are examples. Which sources are used is decided in `07-content-sourcing.md`.
@@ -165,6 +165,3 @@ Converters collapse the source's layout whitespace before splitting text into ru
   ]
 }
 ```
-
-## Open questions
-- Which marks and blocks do the MVP apps draw? Everything not drawn shows as plain text. The proposal is to draw what the MVP content needs: stanzas, paragraphs, line breaks, indentation, italic, `lang`, the staggered layout of split lines, and speakers and stage directions if drama passages are seeded. (D-037)

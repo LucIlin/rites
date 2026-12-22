@@ -4,7 +4,7 @@
 TODO
 
 ## Screens
-TODO. List each MVP screen, what it shows and where it leads.
+TODO. List each screen, what it shows and where it leads.
 
 ## Platform notes
 Android and iOS are native, so each follows its own platform conventions.

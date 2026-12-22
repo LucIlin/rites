@@ -15,11 +15,11 @@ Only record a decision when the user explicitly confirms it ("log that", "decide
 
 | File | Covers |
 |---|---|
-| `docs/01-product.md` | Target users, MVP scope, what's out of scope, screens |
+| `docs/01-product.md` | Target users, what's out of scope, screens |
 | `docs/02-data-model.md` | Tables, fields, relationships |
 | `docs/03-api-contract.md` | Endpoints, requests, responses |
 | `docs/04-architecture.md` | How backend, Android and iOS fit together; stack and libraries |
-| `docs/05-build-plan.md` | Order of work, steps, "done when" checks |
+| `docs/05-build-plan.md` | Order of work, steps, "done when" checks, and everything about the MVP (scope, schema, what is left out) |
 | `docs/06-design-notes.md` | Screen layout, look and feel |
 | `docs/07-content-sourcing.md` | Content sources and usage rights |
 | `docs/08-passage-text-format.md` | Format of PassageText.Content: blocks, lines, runs, marks, notes |
