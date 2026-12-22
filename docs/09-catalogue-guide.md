@@ -1,14 +1,27 @@
-# 09 Catalogue guide
+# Cataloguing guide
+Status: post-MVP draft. During the MVP, content is entered by hand through the seed file.
 
-Describes the process for cataloguing, including how passages are tagged (D-055).
-The tables and constraints are in `02-data-model.md`.
+## Principles
+- Search before creating; a person (or AI) confirms matches
+- Content is attached by ID, never by name
 
-## Cataloguing process
-TODO
+## Tags
+- Creating a tag: Name, Description, Type, ScopeNote when edges are unclear
+- Variant or new tag?
+- Naming: themes are named more specifically than emotions
+- Homographs: the four criteria (meaning, convention, quality of
+  synonyms, fit with related tags), outcome recorded in both ScopeNotes
+- Building the starting vocabulary
 
-## Tagging
-TODO: the steps for tagging a passage.
+## People
+- Matching spellings; dates and Wikidata ID to tell people apart
+- Pen names (open question)
 
-### Guidelines
-- Every tag name is unique, across all tag types. A theme and an emotion can't share a name (D-054).
-- Themes should be more specific than emotions (D-056).
+## Works
+- Find the original by author first, then title
+
+## Fixing mistakes
+- Merging duplicate tags and people
+
+## Review reports
+- What to check after entering content

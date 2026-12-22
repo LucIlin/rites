@@ -475,3 +475,12 @@
 - **Rejected options:** none stated
 - **Updated:** `docs/05-build-plan.md` (MVP, new section), `docs/01-product.md` (MVP scope and Left out of the MVP removed, Language added), `docs/02-data-model.md` (Connections, MVP schema removed, Open questions), `docs/04-architecture.md` (How they fit together), `docs/06-design-notes.md` (Screens), `docs/08-passage-text-format.md` (Search copy, Open questions removed), `CLAUDE.md` (Documentation layout), `.claude/skills/decision-log/SKILL.md` (Where decisions go)
 - **Note:** Earlier entries, such as D-006, D-015, D-018, D-026 and D-037, point to MVP text in the docs it was moved from. That text is now in `docs/05-build-plan.md`.
+
+## D-058: Outline of the cataloguing guide
+- **Date:** 2026-12-22
+- **Status:** DECIDED
+- **Decision:** `docs/09-catalogue-guide.md` is a post-MVP draft with the sections Principles, Tags, People, Works, Fixing mistakes and Review reports. The guideline from D-056 is worded as a naming rule: themes are named more specifically than emotions. Homographs are settled by four criteria (meaning, convention, quality of synonyms, fit with related tags), and the outcome is recorded in both ScopeNotes.
+- **Why:** none stated
+- **Rejected options:** none stated
+- **Updated:** `docs/09-catalogue-guide.md` (rewritten in full)
+- **Note:** Two lines in the guide differ from earlier decisions, which are unchanged until this is settled. The guide mentions a seed file, while D-043 says no seed files are kept. The guide lets a person or AI confirm matches, while D-047 says a human confirms and the system never decides.
