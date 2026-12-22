@@ -132,11 +132,11 @@
 
 ## D-017: Final list of Passage.Form values
 - **Date:** 2026-11-18
-- **Status:** OPEN
-- **Decision:** The starting set is `verse`, `prose` and `drama`. The final list is not decided.
+- **Status:** DECIDED (2026-12-22)
+- **Decision:** `Passage.Form` is an enum with the values `poem`, `prose`, `verse_drama` and `song`.
 - **Why:** none stated
-- **Rejected options:** none stated
-- **Updated:** none
+- **Rejected options:** The starting set `verse`, `prose` and `drama` – none stated
+- **Updated:** `docs/02-data-model.md` (Passage, Open questions)
 
 ## D-018: Database design source of truth
 - **Date:** 2026-11-18

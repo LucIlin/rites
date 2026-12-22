@@ -197,7 +197,7 @@ An excerpt, independent of any single wording. Its wordings are stored in Passag
 |---|---|---|
 | PassageID | no | PK, UUID. |
 | OriginalWorkID | no | UUID, FK → Work, ON DELETE RESTRICT. Indexed. The original Work the passage comes from (D-028). |
-| Form | no | Enum `passage_form`: `verse`, `prose`, `drama`. The final list is open (D-017). |
+| Form | no | Enum `passage_form`: `poem`, `prose`, `verse_drama`, `song` (D-017). |
 | Context | yes | |
 
 A Passage may have no PassageText (D-030).
@@ -289,5 +289,4 @@ How connections will work is an open question (D-016).
 
 ## Open questions
 - How do connections between passages work? Are they typed or plain links? Are they derived from shared tags or stored? (D-016)
-- What is the final list of `Passage.Form` values? (D-017)
 - Which format does `PassageText.Content` use? The draft is a JSON document in `jsonb`, see `08-passage-text-format.md` (D-034).
