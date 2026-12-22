@@ -51,4 +51,4 @@ A list of domain or business terms used in Rites.
 | Word    | Explanation            |
 |---------|------------------------|
 | Passage | The excerpts and works |
-
+| Editor  | A person with the authority to modify the database (see `docs/09-catalogue-guide.md`) |

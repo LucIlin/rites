@@ -502,3 +502,12 @@
 - **Why:** They are cataloguing questions, not backend rules.
 - **Rejected options:** Only a human confirms matches (D-047) – none stated
 - **Updated:** `docs/02-data-model.md` (Design principles, Relationships, Backend rules: 9, 10 and 12 moved out, 11 and 13–15 renumbered 9–12), `docs/09-catalogue-guide.md` (Principles, People), `docs/decisions.md` (notes on D-047 and D-058)
+
+## D-061: Role of the editor
+- **Date:** 2026-12-22
+- **Status:** DECIDED
+- **Decision:** An editor is a person with the authority to modify the database. The editor makes the fine-grained edits and nuanced adjustments the catalogue needs.
+- **Why:** The database will work as a catalogue, which allows fine-grained editing and nuanced adjustments, and these will be necessary.
+- **Rejected options:** none stated
+- **Updated:** `docs/09-catalogue-guide.md` (The editor, new section), `CLAUDE.md` (Glossary)
+- **See also:** D-050 (editorial review), D-060 (who confirms matches)

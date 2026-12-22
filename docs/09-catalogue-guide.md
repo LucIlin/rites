@@ -1,6 +1,12 @@
 # Cataloguing guide
 Status: post-MVP draft. During the MVP, content is entered by hand through the seed file.
 
+## The editor
+- An editor is a person with the authority to modify the database (D-061)
+- The database works as a catalogue, so it allows fine-grained editing and
+  nuanced adjustments. These will be necessary, and making them is the
+  editor's role
+
 ## Principles
 - Search before creating; an editor or AI confirms matches
 - Content is attached by ID, never by name
