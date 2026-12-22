@@ -21,7 +21,12 @@ TODO: confirm and trim this list.
 TODO: accounts, favourites, search, offline, social features, per-user personalisation. Decide in or out (D-006).
 
 ### Content
-MVP content is entered by hand through a seed file. After that, the database is the sole source of truth, and the seed file is not kept in parallel with a live database (D-059).
+MVP content is entered by hand in a seed file and loaded through the backend. After that, the database is the sole source of truth, and the seed file is not kept in parallel with a live database (D-059).
+
+### Temporary arrangements
+| Temporary arrangement | Replaced by | Ends when |
+|---|---|---|
+| MVP content written in a seed file and loaded through the backend | The editorial dashboard, editing production through the backend (D-062, D-063) | Launch, or when a second catalogue editor joins |
 
 ### Schema
 The MVP schema will be derived from the current revision in `02-data-model.md` (D-026).

@@ -7,6 +7,18 @@ Status: post-MVP draft. During the MVP, content is entered by hand through the s
   nuanced adjustments. These will be necessary, and making them is the
   catalogue editor's role
 
+## The editorial dashboard
+The dashboard is a separate interface for catalogue editors, planned for later
+(D-062). It is this guide turned into screens, for creating tags, adding
+passages, matching people and fixing mistakes. For example:
+
+- "Search before creating" becomes a search box that shows existing matches
+  before the "create" button is enabled
+- Settling a homograph becomes a screen that compares two tags
+
+It always goes through the backend, never straight to the tables, so every
+backend rule applies to editors automatically (D-063).
+
 ## Principles
 - Search before creating; a catalogue editor or AI confirms matches
 - Content is attached by ID, never by name

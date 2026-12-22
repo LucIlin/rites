@@ -512,3 +512,20 @@
 - **Updated:** `docs/09-catalogue-guide.md` (The catalogue editor, new section; Principles, People), `CLAUDE.md` (Glossary)
 - **Note:** The role is called "catalogue editor" because "editor" in `docs/08-passage-text-format.md` (Notes) means the editor of the source edition.
 - **See also:** D-050 (editorial review), D-060 (who confirms matches)
+
+## D-062: Editorial dashboard for catalogue editors
+- **Date:** 2026-12-22
+- **Status:** DECIDED
+- **Decision:** Catalogue editors will later have an editorial dashboard, a separate interface for managing the catalogue: creating tags, adding passages, matching people and fixing mistakes. It turns the cataloguing guide into screens. It replaces the seed file at launch, or when a second catalogue editor joins.
+- **Why:** After launch production is the source of truth, and it needs a way to edit content that isn't SQL.
+- **Rejected options:** Editing production with SQL – none stated
+- **Updated:** `docs/04-architecture.md` (Components), `docs/05-build-plan.md` (MVP: Content, Temporary arrangements), `docs/07-content-sourcing.md` (Loading), `docs/09-catalogue-guide.md` (The editorial dashboard, new section)
+- **See also:** D-045, D-059, D-061
+
+## D-063: The dashboard writes only through the backend
+- **Date:** 2026-12-22
+- **Status:** DECIDED
+- **Decision:** The editorial dashboard must go through the backend and never write straight to the tables. It calls the same backend methods as the seed file.
+- **Why:** Every backend rule then applies to catalogue editors automatically, and the effort of routing writes through the backend pays off a second time.
+- **Rejected options:** Ready-made tools that put an editing screen on top of a PostgreSQL database – they write to the tables directly and skip every backend rule (`NormalizedName`, the matching name variant, at least one author)
+- **Updated:** `docs/04-architecture.md` (How they fit together), `docs/05-build-plan.md` (MVP, Temporary arrangements), `docs/07-content-sourcing.md` (Loading), `docs/09-catalogue-guide.md` (The editorial dashboard)
