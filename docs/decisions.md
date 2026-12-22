@@ -529,3 +529,12 @@
 - **Why:** Every backend rule then applies to catalogue editors automatically, and the effort of routing writes through the backend pays off a second time.
 - **Rejected options:** Ready-made tools that put an editing screen on top of a PostgreSQL database – they write to the tables directly and skip every backend rule (`NormalizedName`, the matching name variant, at least one author)
 - **Updated:** `docs/04-architecture.md` (How they fit together), `docs/05-build-plan.md` (MVP, Temporary arrangements), `docs/07-content-sourcing.md` (Loading), `docs/09-catalogue-guide.md` (The editorial dashboard)
+
+## D-064: Process for settling homographs
+- **Date:** 2026-12-22
+- **Status:** DECIDED
+- **Decision:** When one word names two different concepts, one tag keeps the word as its preferred name and the other gets its own preferred name, with the shared word as a variant that is not preferred. Four criteria decide which tag keeps the word: meaning, convention, quality of synonyms and fit with related tags. No criterion wins automatically; if they disagree, the names that leave a reader least likely to pick the wrong tag are chosen. Both ScopeNotes name the other tag and record the reason. Each language is decided separately.
+- **Why:** Two tags can't share a preferred name in the same language (D-054).
+- **Rejected options:** none stated
+- **Updated:** `docs/09-catalogue-guide.md` (Tags, Homographs)
+- **See also:** D-056, D-058

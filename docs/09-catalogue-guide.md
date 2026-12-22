@@ -38,7 +38,7 @@ one tag keeps the word and the other needs a different preferred name.
 First check that there really are two concepts. If the same passages would get
 both tags for the same reason, it is one tag, not a homograph.
 
-Then weigh four criteria to decide which tag keeps the word:
+Then weigh four criteria to decide which tag keeps the word (D-064):
 
 1. **Meaning:** which concept does a reader think of first when they see the
    word on its own?
