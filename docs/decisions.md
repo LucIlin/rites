@@ -388,7 +388,7 @@
 - **Why:** Implements authority control (D-046).
 - **Rejected options:** Revision 3 – none stated
 - **Updated:** `docs/02-data-model.md` (Status, Conventions, Entities diagram, Person, PersonNameVariant, Work, Relationships, Backend rules), `docs/08-passage-text-format.md` (Languages, Search copy), `docs/05-build-plan.md` (Step 1), `docs/04-architecture.md` (Components)
-- **Note:** D-060 changes who confirms a match (an editor or AI) and moves the matching process from the backend rules to `docs/09-catalogue-guide.md`. The rest of this entry stands.
+- **Note:** D-060 changes who confirms a match (a catalogue editor or AI) and moves the matching process from the backend rules to `docs/09-catalogue-guide.md`. The rest of this entry stands.
 
 ## D-048: `und` for name variants of undetermined language
 - **Date:** 2026-11-24
@@ -498,16 +498,17 @@
 ## D-060: Matching people is a cataloguing process
 - **Date:** 2026-12-22
 - **Status:** DECIDED
-- **Decision:** Searching before creating a person, confirming a match and adding new spellings as variants are part of the cataloguing process, not backend rules. An editor or AI confirms the match. This changes that part of D-047.
+- **Decision:** Searching before creating a person, confirming a match and adding new spellings as variants are part of the cataloguing process, not backend rules. A catalogue editor or AI confirms the match. This changes that part of D-047.
 - **Why:** They are cataloguing questions, not backend rules.
 - **Rejected options:** Only a human confirms matches (D-047) – none stated
 - **Updated:** `docs/02-data-model.md` (Design principles, Relationships, Backend rules: 9, 10 and 12 moved out, 11 and 13–15 renumbered 9–12), `docs/09-catalogue-guide.md` (Principles, People), `docs/decisions.md` (notes on D-047 and D-058)
 
-## D-061: Role of the editor
+## D-061: Role of the catalogue editor
 - **Date:** 2026-12-22
 - **Status:** DECIDED
-- **Decision:** An editor is a person with the authority to modify the database. The editor makes the fine-grained edits and nuanced adjustments the catalogue needs.
+- **Decision:** A catalogue editor is a person with the authority to modify the database. The catalogue editor makes the fine-grained edits and nuanced adjustments the catalogue needs.
 - **Why:** The database will work as a catalogue, which allows fine-grained editing and nuanced adjustments, and these will be necessary.
 - **Rejected options:** none stated
-- **Updated:** `docs/09-catalogue-guide.md` (The editor, new section), `CLAUDE.md` (Glossary)
+- **Updated:** `docs/09-catalogue-guide.md` (The catalogue editor, new section; Principles, People), `CLAUDE.md` (Glossary)
+- **Note:** The role is called "catalogue editor" because "editor" in `docs/08-passage-text-format.md` (Notes) means the editor of the source edition.
 - **See also:** D-050 (editorial review), D-060 (who confirms matches)

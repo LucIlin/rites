@@ -48,7 +48,7 @@ All rights reserved (see `README.md`). The code is provided for viewing only, so
 
 A list of domain or business terms used in Rites.
 
-| Word    | Explanation            |
-|---------|------------------------|
-| Passage | The excerpts and works |
-| Editor  | A person with the authority to modify the database (see `docs/09-catalogue-guide.md`) |
+| Word             | Explanation            |
+|------------------|------------------------|
+| Passage          | The excerpts and works |
+| Catalogue editor | A person with the authority to modify the database (see `docs/09-catalogue-guide.md`) |

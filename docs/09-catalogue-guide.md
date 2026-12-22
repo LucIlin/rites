@@ -1,14 +1,14 @@
 # Cataloguing guide
 Status: post-MVP draft. During the MVP, content is entered by hand through the seed file.
 
-## The editor
-- An editor is a person with the authority to modify the database (D-061)
+## The catalogue editor
+- A catalogue editor is a person with the authority to modify the database (D-061)
 - The database works as a catalogue, so it allows fine-grained editing and
   nuanced adjustments. These will be necessary, and making them is the
-  editor's role
+  catalogue editor's role
 
 ## Principles
-- Search before creating; an editor or AI confirms matches
+- Search before creating; a catalogue editor or AI confirms matches
 - Content is attached by ID, never by name
 
 ## Tags
@@ -22,8 +22,8 @@ Status: post-MVP draft. During the MVP, content is entered by hand through the s
 ## People
 - Search before creating a person: look up `NormalizedName` across all
   variants, plus a similarity search to catch near-misses
-- An editor or AI confirms the match, using dates, Wikidata ID and
-  existing works; the backend only suggests
+- A catalogue editor or AI confirms the match, using dates, Wikidata ID
+  and existing works; the backend only suggests
 - A spelling not yet known for a confirmed person is added as a variant
 - Pen names (open question)
 
