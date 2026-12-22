@@ -411,3 +411,34 @@
 - **Why:** The database is finite and its categorization isn't likely to change once finalized, so nuanced manual intervention in the dataset can be relied on.
 - **Rejected options:** none stated
 - **Updated:** `docs/02-data-model.md` (Design principles), `docs/07-content-sourcing.md` (Editorial review, new section)
+
+## D-051: Schema revision 5 adopted
+- **Date:** 2026-12-22
+- **Status:** DECIDED
+- **Decision:** The schema follows revision 5 of the ER diagram.
+  - Tag gains a required, non-blank `Description` (reader-facing, in English) and a nullable `ScopeNote` (internal tagging guidance that defines the boundaries of the tag, used for connecting TagNameVariants to Tags). They are separate.
+  - New table TagNameVariant (TagNameVariantID, TagID, Name, NormalizedName, LanguageTag, IsPreferred), with UNIQUE (TagID, NormalizedName, LanguageTag), a partial UNIQUE (TagID, LanguageTag) WHERE IsPreferred and a partial UNIQUE (NormalizedName, LanguageTag) WHERE IsPreferred.
+  - `Person.Name` and `Tag.Name` are the English default names, and each always has a matching `en` preferred variant (backend).
+  - The app shows the preferred name in the reader's interface language, otherwise the English name. This now covers tags as well as people.
+  - `NormalizedName` is computed by the backend on every insert and update.
+  - Every name variant records the language that uses that spelling. If the language can't be determined, the variant is not stored.
+- **Why:** none stated
+- **Rejected options:** Revision 4 – none stated
+- **Updated:** `docs/02-data-model.md` (Status, Design principles, Conventions, Entities diagram, Person, PersonNameVariant, Tag, TagNameVariant, Relationships, Backend rules), `docs/05-build-plan.md` (Step 1)
+- **Note:** The diagram doesn't give delete rules for TagNameVariant. They follow PersonNameVariant: CASCADE from Tag, RESTRICT from Language.
+
+## D-052: Internal columns stay out of the API
+- **Date:** 2026-12-22
+- **Status:** DECIDED
+- **Decision:** Columns marked internal are used only by backend logic and are never included in API responses. They are `Tag.ScopeNote`, `PersonNameVariant.NormalizedName` and `TagNameVariant.NormalizedName`.
+- **Why:** none stated
+- **Rejected options:** none stated
+- **Updated:** `docs/02-data-model.md` (Conventions, Entities diagram, PersonNameVariant, Tag, TagNameVariant), `docs/03-api-contract.md` (Conventions)
+
+## D-053: Reader-facing text stored in English on the entity
+- **Date:** 2026-12-22
+- **Status:** DECIDED
+- **Decision:** Reader-facing text is stored in English on the entity itself. Other languages go in a separate translation table when localization is added, and that table never holds English.
+- **Why:** none stated
+- **Rejected options:** none stated
+- **Updated:** `docs/02-data-model.md` (Conventions, Tag)
