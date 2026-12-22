@@ -349,6 +349,7 @@
 - **Why:** Seed files would not be kept up to date and would turn stale quickly.
 - **Rejected options:** Seed files carrying fixed UUIDs for every catalog row (D-031) – they would go stale
 - **Updated:** `docs/02-data-model.md` (Conventions, Person), `docs/07-content-sourcing.md` (Loading)
+- **Note:** D-059 changes the part about seed files: one is used for the MVP, before the database is the sole source of truth. The rest of this entry stands.
 
 ## D-044: Hardcoded GUID for the `unknown` Person
 - **Date:** 2026-11-24
@@ -483,4 +484,12 @@
 - **Why:** none stated
 - **Rejected options:** none stated
 - **Updated:** `docs/09-catalogue-guide.md` (rewritten in full)
-- **Note:** Two lines in the guide differ from earlier decisions, which are unchanged until this is settled. The guide mentions a seed file, while D-043 says no seed files are kept. The guide lets a person or AI confirm matches, while D-047 says a human confirms and the system never decides.
+- **Note:** The guide's mention of a seed file is settled by D-059. One line still differs from an earlier decision, which is unchanged until this is settled. The guide lets a person or AI confirm matches, while D-047 says a human confirms and the system never decides.
+
+## D-059: Seed file for the MVP
+- **Date:** 2026-12-22
+- **Status:** DECIDED
+- **Decision:** A seed file is used for the MVP. After that, the database is the sole source of truth, including for the cataloguing process. Seed files do not remain in parallel with a live database. This changes the part of D-043 that ruled out seed files altogether.
+- **Why:** none stated
+- **Rejected options:** Seed files kept in parallel with a live database – they would go stale (D-043)
+- **Updated:** `docs/05-build-plan.md` (MVP, Content), `docs/07-content-sourcing.md` (Loading), `docs/decisions.md` (notes on D-043 and D-058)
