@@ -388,6 +388,7 @@
 - **Why:** Implements authority control (D-046).
 - **Rejected options:** Revision 3 – none stated
 - **Updated:** `docs/02-data-model.md` (Status, Conventions, Entities diagram, Person, PersonNameVariant, Work, Relationships, Backend rules), `docs/08-passage-text-format.md` (Languages, Search copy), `docs/05-build-plan.md` (Step 1), `docs/04-architecture.md` (Components)
+- **Note:** D-060 changes who confirms a match (an editor or AI) and moves the matching process from the backend rules to `docs/09-catalogue-guide.md`. The rest of this entry stands.
 
 ## D-048: `und` for name variants of undetermined language
 - **Date:** 2026-11-24
@@ -484,7 +485,7 @@
 - **Why:** none stated
 - **Rejected options:** none stated
 - **Updated:** `docs/09-catalogue-guide.md` (rewritten in full)
-- **Note:** The guide's mention of a seed file is settled by D-059. One line still differs from an earlier decision, which is unchanged until this is settled. The guide lets a person or AI confirm matches, while D-047 says a human confirms and the system never decides.
+- **Note:** The guide's mention of a seed file is settled by D-059, and who confirms matches is settled by D-060.
 
 ## D-059: Seed file for the MVP
 - **Date:** 2026-12-22
@@ -493,3 +494,11 @@
 - **Why:** none stated
 - **Rejected options:** Seed files kept in parallel with a live database – they would go stale (D-043)
 - **Updated:** `docs/05-build-plan.md` (MVP, Content), `docs/07-content-sourcing.md` (Loading), `docs/decisions.md` (notes on D-043 and D-058)
+
+## D-060: Matching people is a cataloguing process
+- **Date:** 2026-12-22
+- **Status:** DECIDED
+- **Decision:** Searching before creating a person, confirming a match and adding new spellings as variants are part of the cataloguing process, not backend rules. An editor or AI confirms the match. This changes that part of D-047.
+- **Why:** They are cataloguing questions, not backend rules.
+- **Rejected options:** Only a human confirms matches (D-047) – none stated
+- **Updated:** `docs/02-data-model.md` (Design principles, Relationships, Backend rules: 9, 10 and 12 moved out, 11 and 13–15 renumbered 9–12), `docs/09-catalogue-guide.md` (Principles, People), `docs/decisions.md` (notes on D-047 and D-058)

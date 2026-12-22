@@ -5,7 +5,8 @@ This document is the source of truth for database design (D-018).
 
 ## Design principles
 - **Authority control** (D-046): each real-world entity is stored once under one ID. A new record is matched against existing ones before it is created,
-  and other rows refer to the entity by ID, never by name. For people this is done with PersonNameVariant and backend rules 9–15.
+  and other rows refer to the entity by ID, never by name. For people this is done with PersonNameVariant and backend rules 9–12,
+  and the matching process is described in `09-catalogue-guide.md` (D-060).
   For tags, TagNameVariant records the names a Tag goes by, and `Tag.ScopeNote` guides which Tag a name belongs to (D-051).
 - **Editorial review** (D-050): the catalog is reviewed and developed by hand in a continuous editorial process after launch.
   The catalog is finite and its categorization is unlikely to change once finalized, so the schema and backend rules don't need to
@@ -254,9 +255,9 @@ Links a Passage to a Tag.
 |---|---|---|---|
 | Language | Work | a Language has zero or many Works; each Work has exactly one Language | RESTRICT |
 | Person | Work | many-to-many through WorkContributor; each Work has at least one author row | CASCADE from Work, RESTRICT from Person |
-| Person | PersonNameVariant | a Person has one or many variants (backend rule 14); each variant belongs to exactly one Person | CASCADE |
+| Person | PersonNameVariant | a Person has one or many variants (backend rule 11); each variant belongs to exactly one Person | CASCADE |
 | Language | PersonNameVariant | a Language has zero or many variants; each variant has exactly one Language | RESTRICT |
-| Tag | TagNameVariant | a Tag has one or many variants (backend rule 14); each variant belongs to exactly one Tag | CASCADE |
+| Tag | TagNameVariant | a Tag has one or many variants (backend rule 11); each variant belongs to exactly one Tag | CASCADE |
 | Language | TagNameVariant | a Language has zero or many variants; each variant has exactly one Language | RESTRICT |
 | Work | Work (translation) | a Work has zero or many translations; each Work translates zero or one Work | RESTRICT |
 | Work | Passage | an original Work has zero or many Passages; each Passage has exactly one original Work | RESTRICT |
@@ -277,13 +278,10 @@ These rules compare several rows, so CHECK constraints can't express them. The b
 
 Authority control and names (D-046, D-047, D-051):
 
-9. Search before creating a Person. Look up `NormalizedName` across all variants, plus a similarity search to catch near-misses.
-10. A human confirms the match, using dates, Wikidata ID and existing works. The system suggests and never decides.
-11. Works are attached to a Person by `PersonID` only. The caller picks an existing person or explicitly creates a new one. Never find-or-create by name.
-12. A spelling not yet known for a confirmed person is added as a variant.
-13. `NormalizedName` is computed by the backend on every insert and update, for both PersonNameVariant and TagNameVariant.
-14. `Person.Name` and `Tag.Name` each always have a matching variant row, with LanguageTag `en` and IsPreferred true. It is kept in sync when the name changes.
-15. Merging two Persons: move the WorkContributor and variant rows to the person you keep, then delete the duplicate, all in one transaction.
+9. Works are attached to a Person by `PersonID` only. The caller picks an existing person or explicitly creates a new one. Never find-or-create by name.
+10. `NormalizedName` is computed by the backend on every insert and update, for both PersonNameVariant and TagNameVariant.
+11. `Person.Name` and `Tag.Name` each always have a matching variant row, with LanguageTag `en` and IsPreferred true. It is kept in sync when the name changes.
+12. Merging two Persons: move the WorkContributor and variant rows to the person you keep, then delete the duplicate, all in one transaction.
 
 ## Connections
 Connections between passages are a **planned system**. They are not part of the schema.
