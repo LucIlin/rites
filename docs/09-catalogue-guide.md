@@ -15,9 +15,53 @@ Status: post-MVP draft. During the MVP, content is entered by hand through the s
 - Creating a tag: Name, Description, Type, ScopeNote when edges are unclear
 - Variant or new tag?
 - Naming: themes are named more specifically than emotions
-- Homographs: the four criteria (meaning, convention, quality of
-  synonyms, fit with related tags), outcome recorded in both ScopeNotes
 - Building the starting vocabulary
+
+### Homographs
+A homograph is one word that names two different concepts, such as "passion"
+for the emotion and for the suffering of Christ. Two tags can't share a
+preferred name in the same language, even if their types differ (D-054), so
+one tag keeps the word and the other needs a different preferred name.
+
+First check that there really are two concepts. If the same passages would get
+both tags for the same reason, it is one tag, not a homograph.
+
+Then weigh four criteria to decide which tag keeps the word:
+
+1. **Meaning:** which concept does a reader think of first when they see the
+   word on its own?
+2. **Convention:** which concept does the word usually name in literary
+   criticism, reference works and other catalogues?
+3. **Quality of synonyms:** which concept has another name that is just as
+   clear and natural? That tag can give up the word more easily.
+4. **Fit with related tags:** which tag would look out of place among its
+   neighbours without the word? Themes are named more specifically than
+   emotions, so between the two the emotion usually keeps the single word.
+
+No criterion wins automatically. If they point in different directions, choose
+the names that leave a reader least likely to pick the wrong tag.
+
+Then record the outcome:
+
+- The tag that keeps the word has it as its preferred name.
+- The other tag gets its own preferred name. The shared word is added to it as
+  a variant that is not preferred, so a search for the word finds both tags.
+- Both ScopeNotes say what the tag covers, name the other tag and say why the
+  word went where it did.
+- Decide separately for each language. Words that clash in English may not
+  clash in another language, and the other way around.
+
+Example, "passion":
+
+| | Emotion | Theme |
+|---|---|---|
+| Meaning | Intense feeling or desire; what most readers think of first | The suffering and death of Christ |
+| Convention | The everyday sense | Established, but usually capitalised or written out |
+| Synonyms | "Ardour" is less familiar | "Passion of Christ" is clear and natural |
+| Related tags | Sits beside "desire" and "longing" | A specific name suits a theme |
+| **Preferred name** | passion | Passion of Christ |
+| **Other variant** | ardour | passion |
+| **ScopeNote** | Intense feeling or desire. For the suffering of Christ, use "Passion of Christ". Keeps the word because it is the everyday sense. | The suffering and death of Christ. For intense feeling, use "passion". Named in full because the full name is clear and the emotion keeps the single word. |
 
 ## People
 - Search before creating a person: look up `NormalizedName` across all
