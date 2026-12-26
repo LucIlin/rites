@@ -8,6 +8,9 @@ Status: Draft, not decided (D-034). Describes the planned format of `PassageText
 3. Each line is a separate unit.
 4. It is supported in PostgreSQL and passes from the database through the backend to the apps without loss and without janky workarounds.
 5. It supports as many languages as reasonably possible.
+6. It encodes both what to display and how to display it. The UI has no knowledge of the type of text, only what to write and how to write it (D-066).
+
+The draft below was written before requirement 6 and has not been checked against it.
 
 ## Overview
 The content is a JSON document in Rites' own schema, stored in a `jsonb` column. It borrows ideas from TEI, the scholarly standard used by Perseus, but is much smaller.

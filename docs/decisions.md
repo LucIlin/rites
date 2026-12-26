@@ -274,6 +274,7 @@
 - **Why:** Other formats convert to it, so the database is source-agnostic. It keeps every detail the author used to convey meaning. Each verse line is a separate unit. It passes losslessly from PostgreSQL through the backend to both apps, because all three parse JSON natively. It supports as many languages as reasonable.
 - **Rejected options:** XML or HTML – need extra parsers on mobile, and HTML also needs cleaning. Inline formatting as character positions – C#, Kotlin, Swift and PostgreSQL count characters differently, so positions disagree between platforms.
 - **Updated:** `docs/08-passage-text-format.md` (new), `docs/02-data-model.md` (PassageText, Open questions), `CLAUDE.md` (Documentation layout), `.claude/skills/decision-log/SKILL.md` (Where decisions go)
+- **Note:** This is the open decision on which JSON format to use. The chosen format has to meet D-066 (2026-12-26). The draft was written before that and has block types that name the kind of text, such as `speech` and `stage`, so it needs to be checked against it.
 
 ## D-035: Notes in a separate list
 - **Date:** 2026-11-22
@@ -538,3 +539,19 @@
 - **Rejected options:** none stated
 - **Updated:** `docs/09-catalogue-guide.md` (Tags, Homographs)
 - **See also:** D-056, D-058
+
+## D-065: Passage.Form for plays written in prose
+- **Date:** 2026-12-26
+- **Status:** OPEN
+- **Decision:** Undecided. `Passage.Form` has `verse_drama` but no value for plays written in prose (D-017). They could use `prose` or get a value of their own.
+- **Why:** none stated
+- **Rejected options:** none stated
+- **Updated:** `docs/02-data-model.md` (Open questions)
+
+## D-066: PassageText.Content encodes what to display and how
+- **Date:** 2026-12-26
+- **Status:** DECIDED
+- **Decision:** `PassageText.Content` encodes both what to display and how to display it. The UI has no knowledge of the type of text, only what to write and how to write it. This is done through the JSON format, which is still to be chosen (D-034).
+- **Why:** none stated
+- **Rejected options:** none stated
+- **Updated:** `docs/02-data-model.md` (PassageText, Open questions), `docs/08-passage-text-format.md` (Requirements), `docs/decisions.md` (note on D-034)

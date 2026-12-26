@@ -211,6 +211,8 @@ The wording of a Passage as it appears in one Work: the original or a translatio
 | WorkID | no | PK part. UUID, FK → Work, ON DELETE RESTRICT. Indexed. |
 | Content | no | Non-blank. |
 
+`Content` encodes both what to display and how to display it. The UI has no knowledge of the type of text, only what to write and how to write it (D-066).
+
 The format of `Content` is drafted in `08-passage-text-format.md` (D-034). `Content` stays a text column until it is decided.
 
 ### Tag
@@ -289,4 +291,5 @@ How connections will work is an open question (D-016).
 
 ## Open questions
 - How do connections between passages work? Are they typed or plain links? Are they derived from shared tags or stored? (D-016)
-- Which format does `PassageText.Content` use? The draft is a JSON document in `jsonb`, see `08-passage-text-format.md` (D-034).
+- Which `Passage.Form` value do passages from plays written in prose get? (D-065)
+- Which JSON format does `PassageText.Content` use? It has to meet D-066. The draft is a JSON document in `jsonb`, see `08-passage-text-format.md` (D-034).
